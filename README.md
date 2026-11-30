@@ -52,8 +52,7 @@ python eval_cae.py --category carpet
 python failure_cases_cae.py --category carpet
 ```
 
-Pass `--steps 20000` explicitly: the default in `train_cae.py` is still 5000. For AITEX use `--category aitex_03` and so on. `eval_cae.py` writes `results/manahil_{rawthreshold,pixel,tilescores}_cae_<category>.json`.
-
+The default for `--steps` is 20000. For AITEX use `--category aitex_03` and so on. `eval_cae.py` writes `results/manahil_{rawthreshold,pixel,tilescores}_cae_<category>.json`.
 ## Checkpoints
 
 `checkpoints/cae/cae_<category>.ckpt` are the files `cae_<category>.pt` renamed, and `SHA256SUMS.txt` holds their checksums (`sha256sum -c SHA256SUMS.txt`). `app/predict_cae.py` loads `~/results/cae_<category>/cae_<category>.pt`, so copy a checkpoint there under that name to use it elsewhere.
