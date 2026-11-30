@@ -53,6 +53,12 @@ python failure_cases_cae.py --category carpet
 ```
 
 The default for `--steps` is 20000. For AITEX use `--category aitex_03` and so on. `eval_cae.py` writes `results/manahil_{rawthreshold,pixel,tilescores}_cae_<category>.json`.
+
+### Ablation: L1 only (5 MVTec classes)
+
+To check whether the SSIM term helps, the CAE was retrained with an L1-only loss. Every other setting is unchanged: 20,000 steps, batch 64, learning rate 2e-4, seed 42, the same map, the same score rule and the same thresholds. Scripts: `src/train_cae_l1only.py` and `src/eval_cae_l1only.py`. Results: `results/manahil_*_cae_l1only_<class>.json`. The L1-only checkpoints stay on the lab PC (`~/results/cae_l1only_*`) and are not in this repo.
+
+Image AUROC, main (L1 + SSIM) / L1 only, single seed: carpet 0.663 / 0.577, grid 0.993 / 0.988, leather 0.851 / 0.898, tile 0.739 / 0.658, wood 0.818 / 0.911. Pixel AUROC: carpet 0.870 / 0.830, grid 0.986 / 0.990, leather 0.989 / 0.983, tile 0.627 / 0.375, wood 0.878 / 0.852. The result is mixed: SSIM helps on carpet and tile and does not help on wood and leather image AUROC. The loss does not explain the gap to Dinomaly and PatchCore. The main CAE results are not replaced by this ablation.
 ## Checkpoints
 
 `checkpoints/cae/cae_<category>.ckpt` are the files `cae_<category>.pt` renamed, and `SHA256SUMS.txt` holds their checksums (`sha256sum -c SHA256SUMS.txt`). `app/predict_cae.py` loads `~/results/cae_<category>/cae_<category>.pt`, so copy a checkpoint there under that name to use it elsewhere.
