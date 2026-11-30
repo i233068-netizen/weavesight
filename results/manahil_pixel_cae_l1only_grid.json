@@ -1,0 +1,13 @@
+{
+  "model": "cae_l1only",
+  "category": "grid",
+  "map_size": [
+    256,
+    256
+  ],
+  "image_auroc": 0.9883040935672515,
+  "pixel_auroc_raw": 0.9902764529533459,
+  "aupro_fpr0.3": 0.9753259420394897,
+  "pixel_threshold_p99.9_val": 0.05409377068281174,
+  "mask_alignment": "masks resized to 256x256 (nearest), same size as images; no crop"
+}

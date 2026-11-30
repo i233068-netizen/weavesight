@@ -1,0 +1,13 @@
+{
+  "model": "cae_l1only",
+  "category": "wood",
+  "map_size": [
+    256,
+    256
+  ],
+  "image_auroc": 0.9114035087719299,
+  "pixel_auroc_raw": 0.8522022392205205,
+  "aupro_fpr0.3": 0.7319431304931641,
+  "pixel_threshold_p99.9_val": 0.053590547293424606,
+  "mask_alignment": "masks resized to 256x256 (nearest), same size as images; no crop"
+}

@@ -1,0 +1,13 @@
+{
+  "model": "cae_l1only",
+  "category": "carpet",
+  "map_size": [
+    256,
+    256
+  ],
+  "image_auroc": 0.5770465489566613,
+  "pixel_auroc_raw": 0.8302884808065857,
+  "aupro_fpr0.3": 0.47226059436798096,
+  "pixel_threshold_p99.9_val": 0.09400343149900436,
+  "mask_alignment": "masks resized to 256x256 (nearest), same size as images; no crop"
+}
