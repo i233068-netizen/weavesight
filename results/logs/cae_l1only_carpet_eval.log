@@ -1,0 +1,10 @@
+checkpoint steps: 20000
+counts val/good/defect: 28 28 89
+IMAGE AUROC (raw, max of map): 0.5770
+P99_main: thr=0.1244 fpr=0.429 recall=0.461
+val_max_sensitivity: thr=0.1258 fpr=0.429 recall=0.438
+mean_plus_3std_sensitivity: thr=0.1305 fpr=0.429 recall=0.371
+MASK FRACTION: 0.016016250476241112 map size (256, 256)
+PIXEL AUROC (raw): 0.8303
+AUPRO (fpr 0.3): 0.4723
+saved 3 result files for carpet

@@ -1,0 +1,6 @@
+/home/i233068/envs/weavesight/lib/python3.13/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/i233068/envs/weavesight/lib/python3.13/site-packages/anomalib/models/image/dinomaly/components/layers.py:22: FutureWarning: The anomalib.models.components.dinov2 package is deprecated and will be removed in a future release. Please use the timm-based feature extractor instead: anomalib.models.components.feature_extractors.TimmFeatureExtractor
+  from anomalib.models.components.dinov2.layers import Attention, DropPath, LayerScale, MemEffAttention
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{"model": "dinomaly", "category": "carpet", "device": "NVIDIA RTX 4000 Ada Generation", "n_images": 20, "warmup": 5, "timed_runs": 50, "first_call_ms": 5529.2, "median_ms": 58.4, "p95_ms": 83.8}

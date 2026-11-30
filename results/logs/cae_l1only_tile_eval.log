@@ -1,0 +1,10 @@
+checkpoint steps: 20000
+counts val/good/defect: 23 33 84
+IMAGE AUROC (raw, max of map): 0.6580
+P99_main: thr=0.1880 fpr=0.000 recall=0.202
+val_max_sensitivity: thr=0.1887 fpr=0.000 recall=0.190
+mean_plus_3std_sensitivity: thr=0.2094 fpr=0.000 recall=0.107
+MASK FRACTION: 0.07037979364395142 map size (256, 256)
+PIXEL AUROC (raw): 0.3749
+AUPRO (fpr 0.3): 0.2580
+saved 3 result files for tile

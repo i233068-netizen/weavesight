@@ -1,0 +1,10 @@
+checkpoint steps: 20000
+counts val/good/defect: 25 19 60
+IMAGE AUROC (raw, max of map): 0.9114
+P99_main: thr=0.0794 fpr=0.053 recall=0.533
+val_max_sensitivity: thr=0.0798 fpr=0.053 recall=0.533
+mean_plus_3std_sensitivity: thr=0.0878 fpr=0.000 recall=0.400
+MASK FRACTION: 0.03862540423870087 map size (256, 256)
+PIXEL AUROC (raw): 0.8522
+AUPRO (fpr 0.3): 0.7319
+saved 3 result files for wood

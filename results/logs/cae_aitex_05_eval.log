@@ -1,0 +1,10 @@
+checkpoint steps: 20000
+counts val/good/defect: 64 77 1
+IMAGE AUROC (raw, max of map): 0.8701
+P99_main: thr=0.1012 fpr=0.143 recall=1.000
+val_max_sensitivity: thr=0.1223 fpr=0.091 recall=0.000
+mean_plus_3std_sensitivity: thr=0.0940 fpr=0.169 recall=1.000
+MASK FRACTION: 5.184075780562125e-05 map size (256, 256)
+PIXEL AUROC (raw): 0.8194
+AUPRO (fpr 0.3): 0.4018
+saved 3 result files for aitex_05
