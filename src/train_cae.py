@@ -5,7 +5,7 @@ from cae_common import *
 p = argparse.ArgumentParser()
 p.add_argument("--category", required=True)
 p.add_argument("--data", default="MVTec_split")
-p.add_argument("--steps", type=int, default=5000)
+p.add_argument("--steps", type=int, default=20000)
 p.add_argument("--batch", type=int, default=64)
 p.add_argument("--lr", type=float, default=2e-4)
 p.add_argument("--seed", type=int, default=42)
