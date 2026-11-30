@@ -5,7 +5,7 @@
   "n_images": 20,
   "warmup": 5,
   "timed_runs": 50,
-  "first_call_ms": 203.8,
-  "median_ms": 7.3,
-  "p95_ms": 15.7
+  "first_call_ms": 449.4,
+  "median_ms": 5.0,
+  "p95_ms": 5.1
 }
