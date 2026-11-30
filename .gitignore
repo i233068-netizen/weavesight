@@ -227,3 +227,4 @@ data/
 *.pth
 lightning_logs/
 app/feedback_log.csv
+app/feedback_log.csv
