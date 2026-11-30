@@ -1,0 +1,4 @@
+val_good: n=24 median max 0.0417 | max in 32px border band: 24/24 | median border-only max 0.0417 | median interior-only max 0.0240
+test_good: n=32 median max 0.0630 | max in 32px border band: 32/32 | median border-only max 0.0630 | median interior-only max 0.0365
+saved P99 threshold 0.0506; saved val median 0.0417, test_good median 0.0630
+POST-HOC DIAGNOSIS ONLY. Not used to change the score rule, thresholds or results.
