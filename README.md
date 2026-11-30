@@ -74,5 +74,5 @@ All numbers are in `results/manahil_merged_table.csv` (12 categories x 3 models)
 - Fabrics 00 and 06 have only 9 and 7 defect tiles.
 - Failure-case figures show worst cases (highest-scoring false alarms, lowest-scoring misses), not typical behaviour.
 - AITEX breakdowns (strip type, tile position, defect size) are post-hoc and single seed. Their causes are unproven.
-- Latency numbers are provisional: the GPU was shared with another user's job.
+- Latency (carpet, full predict() path, median of 50 timed calls after 5 warm-up calls, idle RTX 4000 Ada, one run each): CAE 5.0 ms, PatchCore 18.7 ms, Dinomaly 34.1 ms. The CAE works on 256x256 inputs while the other two use their own preprocessing, so the work per call is not identical. Earlier runs on a shared GPU gave the same order (CAE, PatchCore, Dinomaly).
 - Unverified: PatchCore's image-score definition, and whether defective AITEX strips were captured differently from defect-free ones, which could inflate AITEX image AUROC.
